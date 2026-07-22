@@ -1,0 +1,6 @@
+string goal_id
+geometry_msgs/PoseStamped goal_pose
+bool use_pose
+---
+bool success
+string message

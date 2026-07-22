@@ -1,0 +1,12 @@
+platform:
+  name: agx_orin
+  can_interface: can0
+  can_bitrate: 500000
+  max_speed_mps: 0.25
+  max_yaw_rate_radps: 0.50
+  pointcloud_stride: 2
+  obstacle_frequency_hz: 15.0
+  debug_markers: true
+  lidar_topic: /livox/lidar
+  imu_topic: /livox/imu
+  notes: Jetson AGX Orin default profile with native SocketCAN.

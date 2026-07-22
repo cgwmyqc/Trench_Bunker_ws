@@ -1,0 +1,9 @@
+string from_id
+string to_id
+float64 speed_limit
+bool bidirectional
+bool enabled
+float64 risk_cost
+---
+bool success
+string message

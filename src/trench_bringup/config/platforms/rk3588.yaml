@@ -1,0 +1,12 @@
+platform:
+  name: rk3588
+  can_interface: can0
+  can_bitrate: 500000
+  max_speed_mps: 0.16
+  max_yaw_rate_radps: 0.35
+  pointcloud_stride: 4
+  obstacle_frequency_hz: 8.0
+  debug_markers: false
+  lidar_topic: /livox/lidar
+  imu_topic: /livox/imu
+  notes: RK3588 CPU-first profile with conservative point cloud rate.

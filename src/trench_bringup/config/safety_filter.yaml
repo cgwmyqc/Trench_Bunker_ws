@@ -1,0 +1,12 @@
+trench_3d_safety_filter:
+  ros__parameters:
+    cloud_timeout_sec: 0.3
+    cmd_timeout_sec: 0.3
+    localization_timeout_sec: 0.5
+    slow_down_m: 1.2
+    stop_m: 0.35
+    normal_max_mps: 0.25
+    slow_max_mps: 0.10
+    max_w_radps: 0.50
+    front_width_m: 0.55
+    side_width_m: 1.0

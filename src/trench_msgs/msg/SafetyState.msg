@@ -1,0 +1,9 @@
+std_msgs/Header header
+bool safe
+bool cmd_overridden
+float32 front_min_distance
+float32 left_min_distance
+float32 right_min_distance
+float32 predicted_collision_time
+string level
+string reason

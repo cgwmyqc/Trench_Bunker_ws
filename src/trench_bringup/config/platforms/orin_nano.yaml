@@ -1,0 +1,12 @@
+platform:
+  name: orin_nano
+  can_interface: can0
+  can_bitrate: 500000
+  max_speed_mps: 0.18
+  max_yaw_rate_radps: 0.40
+  pointcloud_stride: 3
+  obstacle_frequency_hz: 10.0
+  debug_markers: false
+  lidar_topic: /livox/lidar
+  imu_topic: /livox/imu
+  notes: Lower-power Jetson Orin Nano profile.

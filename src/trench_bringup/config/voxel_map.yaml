@@ -1,0 +1,8 @@
+trench_voxel_obstacle_map:
+  ros__parameters:
+    input_topic: /obstacle/cloud_collision
+    marker_topic: /obstacle/voxel_markers
+    resolution_m: 0.08
+    stale_time_sec: 1.0
+    publish_rate_hz: 10.0
+    marker_stride: 1

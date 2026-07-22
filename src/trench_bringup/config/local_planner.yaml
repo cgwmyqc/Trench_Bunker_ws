@@ -1,0 +1,8 @@
+trench_local_planner:
+  ros__parameters:
+    normal_speed_mps: 0.16
+    avoid_speed_mps: 0.06
+    max_yaw_rate_radps: 0.45
+    lookahead_m: 0.8
+    heading_gain: 1.4
+    corridor_center_gain: 0.8

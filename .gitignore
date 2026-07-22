@@ -1,0 +1,80 @@
+# ROS 2 / colcon build products
+/build/
+/install/
+/log/
+/.colcon/
+
+# Test and coverage outputs
+/.pytest_cache/
+/.coverage
+/coverage/
+/htmlcov/
+/**/*.gcda
+/**/*.gcno
+/**/*.gcov
+/test_results/
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# C/C++ and CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+*.o
+*.obj
+*.so
+*.so.*
+*.a
+*.la
+*.lo
+*.d
+*.exe
+*.out
+
+# ROS runtime data
+/.ros/
+rosbag2_*/
+*.db3
+*.mcap
+*.bag
+*.bag.active
+
+# Mapping and point cloud artifacts
+data/
+maps/
+map/
+*.pcd
+*.ply
+*.pgm
+*.bt
+*.ot
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.cache/
+tmp/
+temp/
+
+# IDE/editor local files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Keep route/config/source files tracked, including src/third_party source trees.

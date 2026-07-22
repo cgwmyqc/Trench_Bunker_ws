@@ -1,0 +1,10 @@
+string waypoint_id
+string action
+float64 wait_sec
+float64 tolerance_xy
+float64 tolerance_yaw
+bool set_as_goal
+---
+bool success
+string waypoint_id
+string message

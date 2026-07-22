@@ -1,0 +1,46 @@
+route:
+  frame_id: map
+  name: cable_trench_default
+  mode: inspection
+  behavior: out_and_back
+  home_node: P0_start
+  goal_node: P2_end
+  blocked_edge_timeout_sec: 10.0
+  patrol_sequence:
+    - P0_start
+    - P1_check
+    - P2_end
+  nodes:
+    - id: P0_start
+      pose: [0.0, 0.0, 0.0, 0.0]
+      tolerance_xy: 0.20
+      tolerance_yaw: 0.30
+      action: none
+      wait_sec: 0.0
+    - id: P1_check
+      pose: [2.0, 0.0, 0.0, 0.0]
+      tolerance_xy: 0.20
+      tolerance_yaw: 0.30
+      action: inspect
+      wait_sec: 2.0
+    - id: P2_end
+      pose: [4.0, 0.0, 0.0, 0.0]
+      tolerance_xy: 0.20
+      tolerance_yaw: 0.30
+      action: none
+      wait_sec: 0.0
+  edges:
+    - from: P0_start
+      to: P1_check
+      distance: 2.0
+      speed_limit: 0.16
+      bidirectional: true
+      enabled: true
+      risk_cost: 0.0
+    - from: P1_check
+      to: P2_end
+      distance: 2.0
+      speed_limit: 0.16
+      bidirectional: true
+      enabled: true
+      risk_cost: 0.0

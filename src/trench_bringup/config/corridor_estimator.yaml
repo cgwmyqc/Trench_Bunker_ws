@@ -1,0 +1,13 @@
+trench_corridor_estimator:
+  ros__parameters:
+    input_cloud_topic: /obstacle/cloud_collision
+    output_topic: /corridor/bounds
+    horizon_m: 3.0
+    ds_m: 0.2
+    default_left_m: 0.6
+    default_right_m: -0.6
+    robot_half_width_m: 0.34
+    safety_margin_m: 0.10
+    obstacle_slice_m: 0.15
+    cloud_timeout_sec: 0.5
+    publish_rate_hz: 10.0
